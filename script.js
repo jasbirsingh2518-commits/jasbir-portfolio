@@ -1,9 +1,8 @@
 // ---- Contact form setup ----
-// To receive messages straight to your inbox, create a free form at https://formspree.io,
-// then paste its endpoint here, e.g. "https://formspree.io/f/abcdwxyz".
-// While this is empty, the form opens the visitor's email app with the message filled in.
-const FORM_ENDPOINT = "";
-const CONTACT_EMAIL = "email-removed@example.com";
+// Messages are sent through Formspree (https://formspree.io), which forwards them to your
+// inbox without your email address ever appearing on the site.
+// Paste your form's endpoint here, e.g. "https://formspree.io/f/abcdwxyz".
+const FORM_ENDPOINT = "https://formspree.io/f/xbgyjooy";
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -100,12 +99,11 @@ form.addEventListener("submit", async (event) => {
   const company = String(data.get("company") || "").trim();
 
   if (!FORM_ENDPOINT) {
-    const subject = `Message from ${name}${company ? `, ${company}` : ""}`;
-    const body = `${data.get("message").trim()}\n\n${name}\n${data.get("email").trim()}${company ? `\n${company}` : ""}`;
-    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    setStatus("Your email app has opened with the message ready. Press send there to finish.");
+    setStatus("The contact form isn't connected yet. Message me on LinkedIn instead.", true);
     return;
   }
+  data.append("_subject", `Website message from ${name}${company ? `, ${company}` : ""}`);
+  data.delete("_gotcha");
 
   button.disabled = true;
   button.textContent = "Sending…";
@@ -121,7 +119,7 @@ form.addEventListener("submit", async (event) => {
     form.querySelectorAll("[aria-invalid]").forEach(f => f.removeAttribute("aria-invalid"));
     setStatus("Message sent. Thanks, I'll reply by email.");
   } catch (e) {
-    setStatus(`The message didn't send. Email me at ${CONTACT_EMAIL} instead.`, true);
+    setStatus("The message didn't send. Try again in a moment, or message me on LinkedIn.", true);
   } finally {
     button.disabled = false;
     button.textContent = "Send message";

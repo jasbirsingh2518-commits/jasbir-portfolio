@@ -42,6 +42,18 @@ const observer = new IntersectionObserver(entries => {
 }, { rootMargin: "-45% 0px -50% 0px" });
 document.querySelectorAll("main section[id]").forEach(s => observer.observe(s));
 
+// ---- Bookshelf: pick a spine to show that book ----
+const spines = [...document.querySelectorAll(".spine")];
+spines.forEach(spine => {
+  spine.addEventListener("click", () => {
+    spines.forEach(s => {
+      const on = s === spine;
+      s.setAttribute("aria-pressed", String(on));
+      document.getElementById(s.getAttribute("aria-controls")).hidden = !on;
+    });
+  });
+});
+
 // ---- Contact form ----
 const form = document.getElementById("contact-form");
 

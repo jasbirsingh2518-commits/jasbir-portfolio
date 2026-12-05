@@ -32,6 +32,9 @@
           <a href="#about" class="dock-link" aria-label="About" title="About">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>
           </a>
+          <a href="#books" class="dock-link" aria-label="Books" title="Books">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h4v14H4zM8 7.5h4v12H8zM13.2 7.9l3.8-1 3.4 12.6-3.8 1z"/></svg>
+          </a>
           <a href="#contact" class="dock-link" aria-label="Contact" title="Contact">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
           </a>
@@ -296,6 +299,76 @@
               <li><strong>Magic.</strong> Close-up magic taught me a lot about holding an audience.</li>
             </ul>
             <p class="langs">English (native), Punjabi (proficient)</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- BOOKS -->
+      <section class="section books" id="books" aria-labelledby="books-title">
+        <div class="section-head">
+          <p class="kicker">(Bookshelf)</p>
+          <h2 id="books-title">Books that shaped <span class="soft">how I think about people.</span></h2>
+        </div>
+
+        <div class="books-grid">
+          <div class="shelf" role="group" aria-label="Choose a book">
+            <button class="spine spine-ink" type="button" aria-controls="book-1" aria-pressed="true" style="--h: 92%; --w: 78px;">
+              <span class="spine-title">The 48 Laws of Power</span>
+              <span class="spine-author">Greene</span>
+            </button>
+            <button class="spine spine-paper" type="button" aria-controls="book-2" aria-pressed="false" style="--h: 78%; --w: 66px;">
+              <span class="spine-title">Alchemy</span>
+              <span class="spine-author">Sutherland</span>
+            </button>
+            <button class="spine spine-mist" type="button" aria-controls="book-3" aria-pressed="false" style="--h: 70%; --w: 60px;">
+              <span class="spine-title">Casino Royale</span>
+              <span class="spine-author">Fleming</span>
+            </button>
+            <button class="spine spine-paper spine-band" type="button" aria-controls="book-4" aria-pressed="false" style="--h: 86%; --w: 72px;">
+              <span class="spine-title">Unreasonable Hospitality</span>
+              <span class="spine-author">Guidara</span>
+            </button>
+            <button class="spine spine-mist" type="button" aria-controls="book-6" aria-pressed="false" style="--h: 74%; --w: 62px;">
+              <span class="spine-title">Influence</span>
+              <span class="spine-author">Cialdini</span>
+            </button>
+            <button class="spine spine-ink" type="button" aria-controls="book-5" aria-pressed="false" style="--h: 98%; --w: 84px;">
+              <span class="spine-title">Thinking, Fast and Slow</span>
+              <span class="spine-author">Kahneman</span>
+            </button>
+          </div>
+
+          <div class="book-details" aria-live="polite">
+            <article class="book" id="book-1">
+              <h3>The 48 Laws of Power</h3>
+              <p class="book-author">Robert Greene</p>
+              <p>A sharp study of influence, perception and reputation. I read it as a book about how people decide who to trust, which is much of what brand building is.</p>
+            </article>
+            <article class="book" id="book-2" hidden>
+              <h3>Alchemy</h3>
+              <p class="book-author">Rory Sutherland</p>
+              <p>Why the illogical idea often beats the logical one in marketing. It's the clearest explanation I know of why perceived value matters as much as real value.</p>
+            </article>
+            <article class="book" id="book-3" hidden>
+              <h3>Casino Royale</h3>
+              <p class="book-author">Ian Fleming</p>
+              <p>The first Bond novel, and pure enjoyment. It's also a lesson in how a character, his tastes and his style can become a luxury brand of their own.</p>
+            </article>
+            <article class="book" id="book-4" hidden>
+              <h3>Unreasonable Hospitality</h3>
+              <p class="book-author">Will Guidara</p>
+              <p>How a restaurant team made extraordinary service the product itself. Full of ideas I'd bring to client experience, loyalty and retention.</p>
+            </article>
+            <article class="book" id="book-6" hidden>
+              <h3>Influence, New and Expanded</h3>
+              <p class="book-author">Robert B. Cialdini</p>
+              <p>The psychology of persuasion, from reciprocity and social proof to scarcity and authority. These principles sit behind so much of modern marketing, from influencer campaigns to luxury launches.</p>
+            </article>
+            <article class="book" id="book-5" hidden>
+              <h3>Thinking, Fast and Slow</h3>
+              <p class="book-author">Daniel Kahneman</p>
+              <p>The psychology of how people actually make decisions, with fast instinct and slow reasoning. Essential reading for understanding consumer behaviour.</p>
+            </article>
           </div>
         </div>
       </section>
